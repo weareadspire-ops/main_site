@@ -81,7 +81,13 @@ const PRESETS: { [K in HalftonePreset]: HalftonePalette } = {
 const DEFAULT_COLUMNS: FooterColumn[] = [
   { title: "Work", links: [{ label: "Index" }, { label: "Archive" }, { label: "Journal" }] },
   { title: "Studio", links: [{ label: "About" }, { label: "Process" }, { label: "Careers" }] },
-  { title: "Contact", links: [{ label: "hello@halden.co" }, { label: "+47 22 00 41 00" }] },
+  {
+    title: "Contact",
+    links: [
+      { label: "weareadspire@gmail.com", href: "mailto:weareadspire@gmail.com" },
+      { label: "+91 88385 12903", href: "tel:+918838512903" },
+    ],
+  },
 ];
 
 const SANS_STACK = '"Manrope", "Inter Tight", "Inter", "Helvetica Neue", Arial, system-ui, sans-serif';

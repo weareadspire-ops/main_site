@@ -70,7 +70,7 @@ export async function POST(req: Request) {
           },
           body: JSON.stringify({
             from: "Adspire Web <enquiries@adspire.media>",
-            to: [process.env.CONTACT_NOTIFICATION_EMAIL || "contact@adspire.media"],
+            to: [process.env.CONTACT_NOTIFICATION_EMAIL || "weareadspire@gmail.com"],
             subject: `New Project Enquiry: ${enquiry.name} (${enquiry.company || "Individual"})`,
             text: `
 Name: ${enquiry.name}

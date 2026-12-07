@@ -8,7 +8,6 @@ import {
   ArrowRight,
   Mail,
   Phone,
-  Headphones,
   CheckCircle2,
   AlertCircle,
   Loader2,
@@ -29,18 +28,13 @@ const smoothEase = [0.25, 0.1, 0.25, 1] as const;
 const CONTACT_LINKS = [
   {
     icon: Mail,
-    label: "contact@adspiremedia.com",
-    href: "mailto:contact@adspiremedia.com",
+    label: "weareadspire@gmail.com",
+    href: "mailto:weareadspire@gmail.com",
   },
   {
     icon: Phone,
-    label: "+91 98765 43210",
-    href: "tel:+919876543210",
-  },
-  {
-    icon: Headphones,
-    label: "support@adspiremedia.com",
-    href: "mailto:support@adspiremedia.com",
+    label: "+91 88385 12903",
+    href: "tel:+918838512903",
   },
 ];
 

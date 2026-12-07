@@ -238,10 +238,10 @@ export function ContactForm() {
                       Email Address
                     </span>
                     <a
-                      href="mailto:contact@adspiremedia.com"
+                      href="mailto:weareadspire@gmail.com"
                       className="text-sm text-white/95 hover:text-[#EE4530] transition-colors font-medium focus:outline-none focus-visible:underline"
                     >
-                      contact@adspiremedia.com
+                      weareadspire@gmail.com
                     </a>
                   </div>
                 </div>
@@ -258,10 +258,10 @@ export function ContactForm() {
                       Mobile Number
                     </span>
                     <a
-                      href="tel:+919876543210"
+                      href="tel:+918838512903"
                       className="text-sm text-white/95 hover:text-[#EE4530] transition-colors font-medium font-mono focus:outline-none focus-visible:underline"
                     >
-                      +91 98765 43210
+                      +91 88385 12903
                     </a>
                   </div>
                 </div>
@@ -428,11 +428,10 @@ export function ContactForm() {
               {/* Feedback Status Notice */}
               {statusMessage.text && (
                 <div
-                  className={`p-4 text-sm font-medium border ${
-                    statusMessage.type === "success"
-                      ? "bg-[#EE4530]/10 border-[#EE4530] text-white"
-                      : "bg-red-950/40 border-red-500/60 text-red-200"
-                  }`}
+                  className={`p-4 text-sm font-medium border ${statusMessage.type === "success"
+                    ? "bg-[#EE4530]/10 border-[#EE4530] text-white"
+                    : "bg-red-950/40 border-red-500/60 text-red-200"
+                    }`}
                   role="alert"
                 >
                   {statusMessage.text}
